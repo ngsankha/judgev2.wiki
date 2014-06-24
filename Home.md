@@ -1,1 +1,1 @@
-Welcome to the judgev2 wiki!
+This wiki is place where all the documentation and design notes about the judge is kept. Read through the pages to gain a complete understanding of the judge.
