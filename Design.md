@@ -1,9 +1,9 @@
 This is a high level design overview of the judge.
 
 ## Goals
-1. Speed
-2. Plugin System
-3. Load balancing
+1. [Speed](#speed)
+2. [Plugin System](#plugin-system)
+3. [Load balancing](#load-balancing)
 
 ### Speed
 The choice to use Node.js in favour of Java (as in the previous version) was made because it allows one to write asynchronous IO applications easily. Surely the JVM is even more fast but since an online judge is an IO bound application it made more sense to use async IO. Node.js allowed us to do that easily.
