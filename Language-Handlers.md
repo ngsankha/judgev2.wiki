@@ -9,9 +9,11 @@ Writing a new language handler is easy. Just use this template:
     return script;
   };
 
-  var getRunScript = function(filename, counter) {
+  var getRunScript = function(filename, time, counter) {
     var script = "cd stage/" + counter + "\n"
-               + "your-command-for-executing-the-file-goes-here <in.txt 1>tmp.txt 2>err.txt\n"
+               + "ulimit -Sv 50000000\n"
+               + "ulimit -St " + time + "\n"
+               + "fakechroot your-command-for-executing-the-file-goes-here <in.txt 1>tmp.txt 2>err.txt\n"
                + "exit 0";
     return script;
   };
