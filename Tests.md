@@ -1,6 +1,6 @@
 The judge uses a test suite written from scratch. To run the tests use the following command:
 
-    node test.js
+    npm test
 
 ## Writing new tests
 
